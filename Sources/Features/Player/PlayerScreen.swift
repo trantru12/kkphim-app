@@ -276,7 +276,7 @@ struct PlayerScreen: View {
             .navigationTitle("Chọn tập")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItem(placement: .navigationBarTrailing) {
                     Button("Đóng") { showEpisodeSheet = false }
                         .foregroundColor(Theme.accent)
                 }
