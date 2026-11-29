@@ -30,14 +30,17 @@ extension Movie {
         guard let p = posterURL, !p.isEmpty else { return thumbFullURL }
         return Self.absolutize(p)
     }
+    
     var thumbFullURL: URL? {
         if let t = thumbURL, !t.isEmpty { return Self.absolutize(t) }
         return Self.absolutize(posterURL ?? "")
     }
+    
     private static func absolutize(_ s: String) -> URL? {
         if s.hasPrefix("http") { return URL(string: s) }
         return URL(string: "https://phimimg.com/\(s.trimmingCharacters(in: CharacterSet(charactersIn: "/")))")
     }
+    
     var cleanEpisodeText: String {
         (episodeCurrent ?? "").trimmingCharacters(in: .whitespaces)
     }
