@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.xcuserstate
+xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# SwiftPM
+.swiftpm/
+.build/
+Package.resolved
+
+# XcodeGen output (generated, don't commit)
+KKPhim.xcodeproj/
+
+# IDE
+.vscode/
+.idea/
+
+# Signing (never commit)
+*.p12
+*.mobileprovision
+*.cer
