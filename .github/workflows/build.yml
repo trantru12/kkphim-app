@@ -27,6 +27,14 @@ jobs:
             -scheme KKPhim \
             -resolvePackageDependencies
 
+      - name: Install iOS platform
+        run: xcodebuild -downloadPlatform iOS
+
+      - name: Archive (unsigned)
+        run: |
+          xcodebuild archive \
+          ...
+
       - name: Archive (unsigned)
         run: |
           xcodebuild archive \
