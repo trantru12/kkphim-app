@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Select Xcode
-        run: sudo xcode-select -s /Applications/Xcode_16.0.app
+        run: sudo xcode-select -s /Applications/Xcode_16.2.app
 
       - name: Install XcodeGen
         run: brew install xcodegen
@@ -27,8 +27,6 @@ jobs:
             -scheme KKPhim \
             -resolvePackageDependencies
 
-      - name: Install iOS platform
-        run: xcodebuild -downloadPlatform iOS
 
       - name: Archive (unsigned)
         run: |
