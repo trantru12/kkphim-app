@@ -17,9 +17,6 @@ settings:
     ENABLE_BITCODE: "NO"
 
 packages:
-  KSPlayer:
-    url: https://github.com/kingslay/KSPlayer
-    from: 2.0.0
   SDWebImageSwiftUI:
     url: https://github.com/SDWebImage/SDWebImageSwiftUI
     from: 3.0.0
@@ -51,8 +48,6 @@ targets:
         UIRequiredDeviceCapabilities:
           - arm64
     dependencies:
-      - package: KSPlayer
-        product: KSPlayer
       - package: SDWebImageSwiftUI
         product: SDWebImageSwiftUI
     settings:
