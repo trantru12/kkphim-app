@@ -31,11 +31,6 @@ jobs:
       - name: Archive (unsigned)
         run: |
           xcodebuild archive \
-          ...
-
-      - name: Archive (unsigned)
-        run: |
-          xcodebuild archive \
             -project KKPhim.xcodeproj \
             -scheme KKPhim \
             -configuration Release \
